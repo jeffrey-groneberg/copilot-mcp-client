@@ -1,0 +1,14 @@
+{
+  "client_id": "https://jeffrey-groneberg.github.io/copilot-mcp-client/client-metadata.json",
+  "client_name": "Jeffrey Groneberg - Copilot app MCP client",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:47321/",
+    "http://127.0.0.1:47321/callback",
+    "http://127.0.0.1/",
+    "http://127.0.0.1/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
